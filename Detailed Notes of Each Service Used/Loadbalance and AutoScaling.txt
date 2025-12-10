@@ -1,0 +1,24 @@
+# 7. Load Balancer + Auto Scaling
+
+## 🌐 Web Load Balancer
+- Internet facing ALB
+- Routes to Web EC2
+
+---
+
+## 🔁 Internal Load Balancer
+- Private ALB
+- Routes to App EC2
+
+---
+
+## 🔄 Auto Scaling Group
+- Launch Template created from AMI  
+- Min: 1  
+- Max: 3  
+- Scaling Trigger: CPU/Traffic  
+
+---
+
+## 📈 Traffic Flow
+User → Web ALB → Web EC2 → Internal ALB → App EC2 → RDS Database  

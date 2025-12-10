@@ -1,0 +1,31 @@
+# 1. S3 Bucket & IAM Role Setup
+
+## 🎯 Objective
+Store application code in S3 and allow EC2 to access it securely.
+
+---
+
+## 🪣 S3 Bucket
+1. Create a new S3 bucket.
+2. Upload web/app source code.
+
+---
+
+## 🔐 IAM Role for EC2
+
+### Create IAM Role:
+- Trusted Entity → **AWS Service**
+- Use Case → **EC2**
+
+### Attach Permissions:
+- AmazonSSMManagedInstanceCore  
+- AmazonS3ReadOnlyAccess  
+
+Attach this role to all EC2 instances.
+
+---
+
+## 👍 Result
+EC2 can securely:
+- connect through SSM (no SSH required)  
+- download code from S3  

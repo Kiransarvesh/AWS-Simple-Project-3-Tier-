@@ -1,0 +1,32 @@
+# 2. VPC, Subnets & Networking
+
+## 🧱 VPC
+- CIDR: **10.0.0.0/16**
+
+---
+
+## 🗂 Subnet Plan (6 Subnets)
+
+| Tier | AZ1 | AZ2 |
+|------|------|------|
+| Web (Public) | Subnet1 | Subnet2 |
+| App (Private) | Subnet3 | Subnet4 |
+| DB (Private) | Subnet5 | Subnet6 |
+
+---
+
+## 🌐 Internet Gateway
+- Attach IGW to VPC
+- Associate with Public Route Table
+
+---
+
+## 📤 NAT Gateway
+- Created in **public subnet**
+- Allocated Elastic IP
+- Used by private subnets for updates
+
+---
+
+## Diagram
+(Place inside `/architecture/vpc-subnets.png`)

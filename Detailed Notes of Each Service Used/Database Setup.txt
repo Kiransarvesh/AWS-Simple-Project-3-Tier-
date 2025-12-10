@@ -1,0 +1,22 @@
+# 5. Database Tier (RDS/Aurora)
+
+## 🗄 Subnet Group
+- Use 2 private DB subnets
+
+---
+
+## 🏛 RDS / Aurora
+- Multi-AZ deployment
+- Private access only
+- Storage encrypted
+
+---
+
+## 🔐 Security
+- Only App Tier SG can access DB
+- No public access
+
+---
+
+## ✔ Outcome
+Highly available replicated database.

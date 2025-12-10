@@ -1,0 +1,17 @@
+# 6. App Tier EC2 Setup
+
+## 🚀 Steps
+1. Launch EC2 in private subnets
+2. Attach IAM Role
+3. Connect via SSM Session Manager
+4. Install software stack
+5. Download code from S3
+6. Configure environment variables
+7. Test database connection
+
+---
+
+## 🧪 AMI Creation
+Once tested:
+- Create AMI → used for scaling
+

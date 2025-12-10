@@ -1,0 +1,22 @@
+# 3. Route Tables
+
+## 🌍 Public Route Table
+- Route: 0.0.0.0/0 → Internet Gateway
+- Subnets: Web Tier (public)
+
+---
+
+## 🛠 App Tier Route Table
+- Route: 0.0.0.0/0 → NAT Gateway
+- Subnets: App Tier (private)
+
+---
+
+## 🔒 Database Route Table
+- No route to Internet
+- Subnets: DB Tier
+
+---
+
+## ✔ Summary
+Each subnet is attached to its correct route table.

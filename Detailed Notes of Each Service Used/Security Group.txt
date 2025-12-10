@@ -1,0 +1,30 @@
+# 4. Security Groups
+
+## 1️⃣ Internet Load Balancer SG
+- Inbound: HTTP (80) from 0.0.0.0/0
+
+---
+
+## 2️⃣ Web Tier SG
+- Inbound: HTTP from LB SG
+
+---
+
+## 3️⃣ Internal Load Balancer SG
+- Inbound: HTTP from Web Tier SG
+
+---
+
+## 4️⃣ App Tier SG
+- Inbound: HTTP / Custom TCP from Internal LB SG
+
+---
+
+## 5️⃣ Database SG
+- Inbound: MySQL (3306) from App Tier SG
+
+---
+
+## 🛡 Principle Followed:
+- Zero Trust  
+- Least Privilege  
