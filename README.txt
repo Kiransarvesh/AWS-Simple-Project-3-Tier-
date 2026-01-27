@@ -150,7 +150,5 @@ This is a **complete industry-level AWS cloud project** suitable for:
 
 ---
 
-## ✨ Author
-Cloud Project by **[Your Name]**
 
 Feel free to connect or raise issues!
